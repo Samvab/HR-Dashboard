@@ -20,14 +20,7 @@ give HR leaders the data they need to act before talent walks out the door.
 5. How does job satisfaction correlate with employee turnover?
 6. Which departments are losing the most talent?
 
-## Dashboard KPIs
-| Metric | Value |
-|---|---|
-| Total Employees | 1,470 |
-| Total Attrition | [your number] |
-| Attrition Rate | [your %] |
-| Active Employees | [your number] |
-| Average Employee Age | [your number] |
+
 
 ## Key Business Insights
 - **R&D department** accounts for the highest attrition — talent 
@@ -59,6 +52,3 @@ give HR leaders the data they need to act before talent walks out the door.
 
 
 
-## Author
-**Samvab Spandan Bisoyi** — Data Analytics | Product Management
-[LinkedIn](your-linkedin-url) | [GitHub](https://github.com/Samvab)
